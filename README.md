@@ -65,10 +65,9 @@ RCDF Reader Pro has everything in RCDF Reader, plus:
 - **Reseal:** lock an RCDF file again with new keys, or make a copy with only the rows you choose.
 - **Convert to GeoParquet:** turn a Shapefile or GeoPackage into a file for maps.
 
-<p>
-  <img src="assets/screenshot-tabulate.png" alt="A crosstab of region by water source in Tabulate" width="49%">
-  <img src="assets/screenshot-dashboard.png" alt="A Dashboard with a bar chart and a donut chart" width="49%">
-</p>
+![A titled table of drinking water by region in Tabulate, with totals, percents and notes, and its Export menu open: Excel, Word, web page, PDF, Slideshow and Quarto](assets/screenshot-tabulate.png)
+
+![A Dashboard with KPI cards, filters, and charts of drinking water, income and schooling](assets/screenshot-dashboard.png)
 
 Pro is a thank-you to Sponsors of the app:
 
