@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/yng-me/rcdf-reader-app/releases/latest"><b>Download the latest version</b></a>
+  <a href="https://github.com/yng-me/rcdf-reader/releases/latest"><b>Download the latest version</b></a>
 </p>
 
 ![RCDF Reader showing a dataset in a table, with its variables listed on the left](assets/screenshot-main.png)
@@ -21,26 +21,28 @@ RCDF Reader is a desktop app for opening encrypted RCDF data files (`.rcdf`), th
 
 - **Open RCDF files** with the key you were given, and also Parquet files.
 - **Browse the data** in a table: sort, filter and search any column.
-- **See what each variable means**, with its labels and value labels.
+- **See what each variable means**, with its labels and value labels. Show value labels alone, or with their codes.
 - **Ask questions with SQL** in the Playground, and keep your scripts.
-- **Save the data** as CSV, Excel, Stata, SPSS or Parquet.
+- **Save the data** as CSV, TSV, Excel, Stata, SPSS, Parquet, JSON or SQLite. Long exports show their progress, and you can cancel them.
 - **View Tabulations and Dashboards** that others made and shared with you.
 
-![Filtering the table to one region, then sorting it by household size](assets/demo-filter-sort.gif)
+![Filtering the table to one region, then sorting it by monthly income](assets/demo-filter-sort.gif)
 
 ![A SQL query and its result in the Playground](assets/screenshot-playground.png)
 
 ## Download and install
 
-Download the latest version, **v0.3.0**:
+Download the latest version, **v0.4.0**:
 
 | Your computer | Download | How to install |
 |---|---|---|
-| Mac | [RCDF Reader for Mac (.dmg)](https://github.com/yng-me/rcdf-reader-app/releases/latest/download/RCDF.Reader_0.3.0_universal.dmg) | Open it and drag RCDF Reader into Applications. |
-| Windows | [RCDF Reader for Windows (.exe)](https://github.com/yng-me/rcdf-reader-app/releases/latest/download/RCDF.Reader_0.3.0_x64-setup.exe) | Run it and follow the steps. |
-| Linux | [.deb](https://github.com/yng-me/rcdf-reader-app/releases/latest/download/RCDF.Reader_0.3.0_amd64.deb) or [.AppImage](https://github.com/yng-me/rcdf-reader-app/releases/latest/download/RCDF.Reader_0.3.0_amd64.AppImage) | Install the `.deb`, or make the `.AppImage` executable and run it. |
+| Mac | [RCDF Reader for Mac (.dmg)](https://github.com/yng-me/rcdf-reader/releases/latest/download/RCDF.Reader_0.4.0_universal.dmg) | Open it and drag RCDF Reader into Applications. |
+| Windows | [RCDF Reader for Windows (.exe)](https://github.com/yng-me/rcdf-reader/releases/latest/download/RCDF.Reader_0.4.0_x64-setup.exe) | Run it and follow the steps. |
+| Linux | [.deb](https://github.com/yng-me/rcdf-reader/releases/latest/download/RCDF.Reader_0.4.0_amd64.deb) or [.AppImage](https://github.com/yng-me/rcdf-reader/releases/latest/download/RCDF.Reader_0.4.0_amd64.AppImage) | Install the `.deb`, or make the `.AppImage` executable and run it. |
 
-Older versions are on the [Releases](https://github.com/yng-me/rcdf-reader-app/releases) page.
+The installers aren't signed yet, so your computer warns you the first time you open RCDF Reader. On a Mac, right-click the app and choose **Open**. On Windows, choose **More info ▸ Run anyway**.
+
+Older versions are on the [Releases](https://github.com/yng-me/rcdf-reader/releases) page.
 
 ## Updates
 
@@ -55,9 +57,13 @@ An RCDF file is locked. To open it, you need its key from the person or office t
 RCDF Reader Pro has everything in RCDF Reader, plus:
 
 - **Tabulate:** build frequency tables and cross-tabulations, and export them.
-- **Dashboards:** make charts, tables and filters into a page you can share.
+- **Dashboards:** make charts, maps, tables and filters into a page you can share.
+- **More files:** open CSV and TSV files, and several RCDF files side by side.
+- **Derived tables from other files:** use files outside your dataset, such as a list of region names.
 - **Lakes:** open and query a whole collection of datasets at once.
-- **Reseal:** lock an RCDF file again with new keys.
+- **Seal:** make a new RCDF file from your data.
+- **Reseal:** lock an RCDF file again with new keys, or make a copy with only the rows you choose.
+- **Convert to GeoParquet:** turn a Shapefile or GeoPackage into a file for maps.
 
 <p>
   <img src="assets/screenshot-tabulate.png" alt="A crosstab of region by water source in Tabulate" width="49%">
@@ -71,10 +77,10 @@ Pro is a thank-you to Sponsors of the app:
 To get it:
 
 1. Download the **Pro** version for your computer:
-   [Mac](https://github.com/yng-me/rcdf-reader-app/releases/latest/download/RCDF.Reader.Pro_0.3.0_universal.dmg) ·
-   [Windows](https://github.com/yng-me/rcdf-reader-app/releases/latest/download/RCDF.Reader.Pro_0.3.0_x64-setup.exe) ·
-   [Linux .deb](https://github.com/yng-me/rcdf-reader-app/releases/latest/download/RCDF.Reader.Pro_0.3.0_amd64.deb) ·
-   [Linux .AppImage](https://github.com/yng-me/rcdf-reader-app/releases/latest/download/RCDF.Reader.Pro_0.3.0_amd64.AppImage)
+   [Mac](https://github.com/yng-me/rcdf-reader/releases/latest/download/RCDF.Reader.Pro_0.4.0_universal.dmg) ·
+   [Windows](https://github.com/yng-me/rcdf-reader/releases/latest/download/RCDF.Reader.Pro_0.4.0_x64-setup.exe) ·
+   [Linux .deb](https://github.com/yng-me/rcdf-reader/releases/latest/download/RCDF.Reader.Pro_0.4.0_amd64.deb) ·
+   [Linux .AppImage](https://github.com/yng-me/rcdf-reader/releases/latest/download/RCDF.Reader.Pro_0.4.0_amd64.AppImage)
 2. In the app, open **Help ▸ Activate…** and save an Activation request.
 3. Send the request as the dialog explains. You'll get an Activation reply back.
 4. Open the reply with **Help ▸ Activate… ▸ Open Activation reply…**.
@@ -87,4 +93,4 @@ Your data stays on your computer. The app doesn't collect or upload what you ope
 
 ## Help
 
-The app has a User Guide under the **Help** menu.
+The app has a User Guide under the **Help** menu, and you can save it as a PDF.
