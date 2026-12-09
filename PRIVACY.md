@@ -40,4 +40,4 @@ Exports and Slideshows are saved only where you choose, and **are not encrypted*
 
 ## Changes and questions
 
-If this policy changes, the date above changes with it, and the new version ships with the app. Ask about it on the releases repository's issues page: [https://github.com/yng-me/rcdf-reader-app/issues](https://github.com/yng-me/rcdf-reader-app/issues).
+If this policy changes, the date above changes with it, and the new version ships with the app. Ask about it on the releases repository's issues page: [https://github.com/yng-me/rcdf-reader/issues](https://github.com/yng-me/rcdf-reader/issues).
