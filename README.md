@@ -13,7 +13,7 @@
   <a href="https://github.com/yng-me/rcdf-reader/releases/latest"><b>Download the latest version</b></a>
 </p>
 
-![RCDF Reader showing a dataset in a table, with its variables listed on the left](assets/screenshot-main.png)
+![The persons table with value labels, and a summary of the relationship variable](assets/screenshot-main.png)
 
 RCDF Reader is a desktop app for opening encrypted RCDF data files (`.rcdf`), the files written by the [`rcdf`](https://github.com/yng-me/rcdf) R package. With it you can look through the data, find what you need, and save it in the format you work with.
 
@@ -22,13 +22,13 @@ RCDF Reader is a desktop app for opening encrypted RCDF data files (`.rcdf`), th
 - **Open RCDF files** with the key you were given, and also Parquet files.
 - **Browse the data** in a table: sort, filter and search any column.
 - **See what each variable means**, with its labels and value labels. Show value labels alone, or with their codes.
-- **Ask questions with SQL** in the Playground, and keep your scripts.
+- **Ask questions with SQL, R or Python** in the Playground, and keep your scripts.
 - **Save the data** as CSV, TSV, Excel, Stata, SPSS, Parquet, JSON or SQLite. Long exports show their progress, and you can cancel them.
 - **View Tabulations and Dashboards** that others made and shared with you.
 
 ![Filtering the table to one region, then sorting it by monthly income](assets/demo-filter-sort.gif)
 
-![A SQL query and its result in the Playground](assets/screenshot-playground.png)
+![An R script in the Playground turning codes into value labels and counting adults' schooling by sex](assets/screenshot-playground.png)
 
 ## Download and install
 
@@ -40,7 +40,7 @@ Download the latest version, **v0.4.0**:
 | Windows | [RCDF Reader for Windows (.exe)](https://github.com/yng-me/rcdf-reader/releases/latest/download/RCDF.Reader_0.4.0_x64-setup.exe) | Run it and follow the steps. |
 | Linux | [.deb](https://github.com/yng-me/rcdf-reader/releases/latest/download/RCDF.Reader_0.4.0_amd64.deb) or [.AppImage](https://github.com/yng-me/rcdf-reader/releases/latest/download/RCDF.Reader_0.4.0_amd64.AppImage) | Install the `.deb`, or make the `.AppImage` executable and run it. |
 
-The installers aren't signed yet, so your computer warns you the first time you open RCDF Reader. On a Mac, right-click the app and choose **Open**. On Windows, choose **More info ▸ Run anyway**.
+The installers aren't signed yet, so your computer warns you the first time you open RCDF Reader. On a Mac, open the app, choose **Done**, then go to **System Settings ▸ Privacy & Security** and click **Open Anyway**. On Windows, choose **More info ▸ Run anyway**.
 
 Older versions are on the [Releases](https://github.com/yng-me/rcdf-reader/releases) page.
 
