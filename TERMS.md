@@ -28,8 +28,8 @@ To the extent the law allows, the author is not liable for any loss or damage ar
 
 ## Third-party software
 
-The app includes software by others under their own licences, listed in its third-party notices; those licences, not these terms, govern that software.
+The app includes software by others under their own licenses, listed in its third-party notices; those licenses, not these terms, govern that software.
 
 ## Changes and questions
 
-If these terms change, the date above changes with it, and the new version ships with the app. Ask about them on the releases repository's issues page: [https://github.com/yng-me/rcdf-reader-app/issues](https://github.com/yng-me/rcdf-reader-app/issues).
+If these terms change, the date above changes with it, and the new version ships with the app. Ask about them on the releases repository's issues page: [https://github.com/yng-me/rcdf-reader/issues](https://github.com/yng-me/rcdf-reader/issues).
