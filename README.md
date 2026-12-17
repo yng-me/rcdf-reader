@@ -36,10 +36,14 @@ RCDF Reader is a desktop app for opening encrypted RCDF data files (`.rcdf`), th
   <img src="assets/demo-filter-sort.gif" alt="Filtering the table to one region, then sorting it by monthly income">
 </picture>
 
+<br>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/screenshot-playground-dark.png">
   <img src="assets/screenshot-playground.png" alt="An R script in the Playground turning codes into value labels and counting adults' schooling by sex">
 </picture>
+
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/screenshot-plugins-dark.png">
@@ -86,6 +90,8 @@ RCDF Reader Pro has everything in RCDF Reader, plus:
   <source media="(prefers-color-scheme: dark)" srcset="assets/screenshot-tabulate-dark.png">
   <img src="assets/screenshot-tabulate.png" alt="A cross-tabulation of school attendance and work by sex in Tabulate, with its title and notes in the Style panel">
 </picture>
+
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/screenshot-dashboard-dark.png">
