@@ -93,7 +93,7 @@ RCDF Reader Pro has everything in RCDF Reader, plus:
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/screenshot-tabulate-dark.png">
-  <img src="assets/screenshot-tabulate.png" alt="A cross-tabulation of school attendance and work by sex in Tabulate, with its title and notes in the Style panel">
+  <img src="assets/screenshot-tabulate.png" alt="A cross-tabulation in Tabulate of having a job or business by relationship to the head and sex, with counts and percents, a footnote and a source note set in the Style panel">
 </picture>
 </p>
 
