@@ -100,7 +100,7 @@ RCDF Reader Pro has everything in RCDF Reader, plus:
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/screenshot-dashboard-dark.png">
-  <img src="assets/screenshot-dashboard.png" alt="A Dashboard with KPI cards, filters, and a chart of households by region">
+  <img src="assets/screenshot-dashboard.png" alt="A Dashboard with KPI cards, a Filter group, a map, bar, area, heatmap, treemap and box charts">
 </picture>
 </p>
 
