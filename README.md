@@ -13,10 +13,12 @@
   <a href="https://github.com/yng-me/rcdf-reader/releases/latest"><b>Download the latest version</b></a>
 </p>
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/screenshot-main-dark.png">
   <img src="assets/screenshot-main.png" alt="The persons table with value labels, and a summary of the relationship variable">
 </picture>
+</p>
 
 RCDF Reader is a desktop app for opening encrypted RCDF data files (`.rcdf`), the files written by the [`rcdf`](https://github.com/yng-me/rcdf) R package. With it you can look through the data, find what you need, and save it in the format you work with.
 
@@ -31,24 +33,26 @@ RCDF Reader is a desktop app for opening encrypted RCDF data files (`.rcdf`), th
 - **Run Plugins:** install a Plugin someone shared with you and run its scripts, tables and Dashboards on your data.
 - **Open files by double-clicking** them: RCDF files, Tabulations, Dashboards and Plugins.
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/demo-filter-sort-dark.gif">
   <img src="assets/demo-filter-sort.gif" alt="Filtering the table to one region, then sorting it by monthly income">
 </picture>
+</p>
 
-<br>
-
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/screenshot-playground-dark.png">
   <img src="assets/screenshot-playground.png" alt="An R script in the Playground turning codes into value labels and counting adults' schooling by sex">
 </picture>
+</p>
 
-<br>
-
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/screenshot-plugins-dark.png">
   <img src="assets/screenshot-plugins.png" alt="A Plugin's Command run on the Dataset, showing the table it made of poverty by region, with its Tabulation and Dashboard">
 </picture>
+</p>
 
 ## Download and install
 
@@ -86,17 +90,19 @@ RCDF Reader Pro has everything in RCDF Reader, plus:
 - **Make Plugins:** bundle your scripts, Tabulations and Dashboards into one file others can install and run.
 - **Convert to GeoParquet:** turn a Shapefile or GeoPackage into a file for maps.
 
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/screenshot-tabulate-dark.png">
   <img src="assets/screenshot-tabulate.png" alt="A cross-tabulation of school attendance and work by sex in Tabulate, with its title and notes in the Style panel">
 </picture>
+</p>
 
-<br>
-
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/screenshot-dashboard-dark.png">
   <img src="assets/screenshot-dashboard.png" alt="A Dashboard with KPI cards, filters, and a chart of households by region">
 </picture>
+</p>
 
 Pro is a thank-you to Sponsors of the app:
 
