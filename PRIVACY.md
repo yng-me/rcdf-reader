@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 1 December 2026
+Last updated: 10 December 2026
 
 RCDF Reader is made by Bhas Abdulsamad, an individual, not a company. This page says what the app does with your data and what, if anything, leaves your computer.
 
@@ -17,6 +17,7 @@ The app collects no analytics, telemetry or crash reports, and nothing that trac
 - **Update checks.** The app asks GitHub for the latest version's details (the file `latest.json` in its public releases repository). GitHub sees that request as it sees any web request, including your IP address. Turn **Check for Updates Automatically** off to check only when you choose **Check for Updates…**.
 - **Lakes you open.** A Lake stored on S3 or in a PostgreSQL database is read from the address you give it, with the credentials you give it, and nowhere else.
 - **Your own R or Python code, with Full access.** Restricted, the default, keeps code off the network. With Full access, code you run can reach whatever it asks for, as it could outside the app.
+- **Packages a Plugin needs.** When you click **Install missing packages**, R downloads them from CRAN (cloud.r-project.org), or Python from PyPI (pypi.org). Those sites see the request, including your IP address. Nothing is downloaded unless you click it. A Plugin's own Scripts always run Restricted.
 
 Nothing else in the app reaches the internet: its pages are blocked from connecting anywhere, and map basemaps come from your own files.
 
